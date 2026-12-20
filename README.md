@@ -28,6 +28,9 @@ Website SEO Deployment (Real-World Business Implementation)
 
 Implemented full SEO optimization for a live business website using Squarespace, including site-wide configuration, page-level metadata, and accessibility improvements. Validated performance and SEO using Google Lighthouse, achieving a 100% SEO score while optimizing within platform constraints.
 
+Git and GitHub Repository Migration & Recovery
+
+This project documents the migration and restoration of my existing cybersecurity portfolio repository on a new Windows 11 Pro laptop. Rather than creating a new repository, I recovered the existing Git environment, diagnosed stale rebase metadata, preserved project files, and restored synchronization with GitHub.
 Google Search Console Implementation & Indexing Analysis
 
 Deployed and configured Google Search Console to verify domain ownership, submit sitemaps, and monitor indexing. Confirmed full page accessibility and analyzed early search performance trends in a live production environment.
